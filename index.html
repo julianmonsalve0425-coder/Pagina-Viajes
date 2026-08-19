@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Aventura Global - Agencia de viajes colombiana. Descubre destinos increíbles como Cartagena, San Andrés y el Eje Cafetero. Viaja, explora y vive experiencias únicas.">
+    <meta name="keywords"
+        content="agencia de viajes, Colombia, Cartagena, San Andrés, Eje Cafetero, paquetes turísticos, viajes, turismo">
+    <meta name="author" content="Aventura Global">
+    <title>Aventura Global — Viaja. Explora. Vive.</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="site-header" id="site-header">
+        <nav class="navbar" aria-label="Navegación principal">
+            <div class="nav-brand">
+                <a href="#inicio" class="brand-link" aria-label="Inicio - Aventura Global">
+                    <span class="brand-icon" aria-hidden="true">✈</span>
+                    <span class="brand-name">Aventura <strong>Global</strong></span>
+                </a>
+            </div>
+
+            <ul class="nav-menu" id="nav-menu" role="list">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#destinos" class="nav-link">Destinos</a></li>
+                <li><a href="#paquetes" class="nav-link">Paquetes</a></li>
+                <li><a href="#galeria" class="nav-link">Galería</a></li>
+                <li><a href="#resenas" class="nav-link">Reseñas</a></li>
+                <li><a href="#contacto" class="nav-link nav-link--cta">Contacto</a></li>
+            </ul>
+
+            <button class="hamburger" id="hamburger" aria-label="Abrir menú de navegación" aria-expanded="false"
+                aria-controls="nav-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="hero" aria-label="Sección de bienvenida">
+            <div class="hero-media">
+                <img src="img/region_caribe.png" alt="Paisaje montañoso de Colombia al atardecer con nubes doradas"
+                    class="hero-bg-img" loading="eager">
+                <div class="hero-overlay" aria-hidden="true"></div>
+            </div>
+
+            <div class="hero-content animate-hero">
+                <span class="hero-badge">🌍 Agencia de Viajes Colombiana</span>
+                <h1 class="hero-title">Descubre tu Próxima<br><em>Aventura</em></h1>
+                <p class="hero-slogan">Viaja. Explora. Vive.</p>
+                <p class="hero-description">
+                    Explora Colombia, descubre lugares increíbles y crea recuerdos que durarán para siempre. Tu aventura
+                    comienza aquí.
+                </p>
+                <div class="hero-actions">
+                    <a href="#destinos" class="btn btn--primary btn--lg">
+                        <span>Explorar Destinos</span>
+                        <span class="btn-icon" aria-hidden="true">→</span>
+                    </a>
+                    <a href="#paquetes" class="btn btn--outline btn--lg">Ver Paquetes</a>
+                </div>
+                <div class="hero-stats" aria-label="Estadísticas de la agencia">
+                    <div class="hero-stat">
+                        <span class="hero-stat__number">500+</span>
+                        <span class="hero-stat__label">Viajeros felices</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat__number">15+</span>
+                        <span class="hero-stat__label">Destinos</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat__number">8</span>
+                        <span class="hero-stat__label">Años de experiencia</span>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#destinos" class="hero-scroll" aria-label="Desplazarse a la sección de destinos">
+                <span class="scroll-text">Explorar</span>
+                <span class="scroll-arrow" aria-hidden="true">↓</span>
+            </a>
+        </section>
+
+        <!-- ===== DESTINOS ===== -->
+        <section id="destinos" class="section destinos" aria-labelledby="destinos-heading">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-tag">Nuestros Destinos</span>
+                    <h2 id="destinos-heading" class="section-title">Colombia te Espera</h2>
+                    <p class="section-subtitle">Tres joyas de Colombia que transformarán tu manera de ver el mundo.</p>
+                </header>
+
+                <div class="destinos-grid">
+
+                    <!-- Destino 1: Cartagena -->
+                    <article class="destino-card fade-in-up" data-destino="cartagena">
+                        <figure class="destino-card__figure">
+                            <img src="img/cartagena.png"
+                                alt="Ciudad amurallada de Cartagena de Indias al atardecer con cielo naranja"
+                                loading="lazy">
+                            <div class="destino-card__overlay" aria-hidden="true"></div>
+                            <span class="destino-card__badge">Más Popular</span>
+                        </figure>
+                        <div class="destino-card__body">
+                            <span class="destino-card__subtitle">Sol, playa y cultura</span>
+                            <h3 class="destino-card__title">Cartagena Mágica</h3>
+                            <p class="destino-card__desc">Destino caribeño reconocido por sus playas, arquitectura
+                                colonial, rica historia y vibrante cultura. Un tesoro del patrimonio mundial.</p>
+                            <div class="destino-card__meta">
+                                <span class="meta-item">☀️ Todo el año</span>
+                                <span class="meta-item">🏖️ Playa y cultura</span>
+                            </div>
+                            <a href="#paquetes" class="btn btn--secondary btn--sm">Ver paquetes →</a>
+                        </div>
+                    </article>
+
+                    <!-- Destino 2: San Andrés -->
+                    <article class="destino-card destino-card--featured fade-in-up" data-destino="san-andres">
+                        <figure class="destino-card__figure">
+                            <img src="img/siete_mares.jpeg"
+                                alt="Aguas cristalinas de siete colores en San Andrés con palmeras tropicales"
+                                loading="lazy">
+                            <div class="destino-card__overlay" aria-hidden="true"></div>
+                            <span class="destino-card__badge destino-card__badge--gold">Mejor Valorado</span>
+                        </figure>
+                        <div class="destino-card__body">
+                            <span class="destino-card__subtitle">El mar de los siete colores</span>
+                            <h3 class="destino-card__title">Paraíso San Andrés</h3>
+                            <p class="destino-card__desc">Destino ideal para disfrutar de playas paradisíacas, aguas
+                                cristalinas de siete colores, naturaleza exuberante y actividades acuáticas únicas.</p>
+                            <div class="destino-card__meta">
+                                <span class="meta-item">🌊 Ideal todo el año</span>
+                                <span class="meta-item">🤿 Deportes acuáticos</span>
+                            </div>
+                            <a href="#paquetes" class="btn btn--secondary btn--sm">Ver paquetes →</a>
+                        </div>
+                    </article>
+
+                    <!-- Destino 3: Eje Cafetero -->
+                    <article class="destino-card fade-in-up" data-destino="eje-cafetero">
+                        <figure class="destino-card__figure">
+                            <img src="img/cafetero.png"
+                                alt="Paisaje verde de montañas del Eje Cafetero colombiano con plantaciones de café"
+                                loading="lazy">
+                            <div class="destino-card__overlay" aria-hidden="true"></div>
+                            <span class="destino-card__badge destino-card__badge--green">Naturaleza</span>
+                        </figure>
+                        <div class="destino-card__body">
+                            <span class="destino-card__subtitle">Naturaleza y tradición</span>
+                            <h3 class="destino-card__title">Aventura Cafetera</h3>
+                            <p class="destino-card__desc">Experiencia rodeada de montañas verdes, naturaleza exuberante,
+                                auténtica cultura cafetera y encantadores pueblos tradicionales patrimoniales.</p>
+                            <div class="destino-card__meta">
+                                <span class="meta-item">☕ Cultura cafetera</span>
+                                <span class="meta-item">🏔️ Ecoturismo</span>
+                            </div>
+                            <a href="#paquetes" class="btn btn--secondary btn--sm">Ver paquetes →</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CARRUSEL ===== -->
+        <section id="carrusel" class="section-carrusel" aria-labelledby="carrusel-heading">
+            <div class="carousel" id="carousel" aria-roledescription="carrusel"
+                aria-label="Galería de destinos destacados">
+                <h2 id="carrusel-heading" class="visually-hidden">Imágenes destacadas de nuestros destinos</h2>
+
+                <div class="carousel-track" id="carousel-track" aria-live="polite">
+
+                    <div class="carousel-slide" role="group" aria-roledescription="diapositiva"
+                        aria-label="Diapositiva 1 de 5">
+                        <img src="img/cartagena.png"
+                            alt="Vista aérea de la Ciudad Amurallada de Cartagena de Indias con el Mar Caribe de fondo"
+                            loading="lazy">
+                        <div class="carousel-caption">
+                            <span class="carousel-caption__tag">Colombia</span>
+                            <h3 class="carousel-caption__title">Cartagena de Indias</h3>
+                            <p class="carousel-caption__text">Patrimonio histórico del Caribe colombiano</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide" role="group" aria-roledescription="diapositiva"
+                        aria-label="Diapositiva 2 de 5">
+                        <img src="img/region_caribe.png"
+                            alt="Playa de aguas turquesas en San Andrés Isla con palmeras y cielo despejado"
+                            loading="lazy">
+                        <div class="carousel-caption">
+                            <span class="carousel-caption__tag">Colombia</span>
+                            <h3 class="carousel-caption__title">San Andrés Isla</h3>
+                            <p class="carousel-caption__text">El mar de los siete colores te espera</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide" role="group" aria-roledescription="diapositiva"
+                        aria-label="Diapositiva 3 de 5">
+                        <img src="img/cultura.png"
+                            alt="Paisaje verde y exuberante del Eje Cafetero colombiano al amanecer" loading="lazy">
+                        <div class="carousel-caption">
+                            <span class="carousel-caption__tag">Colombia</span>
+                            <h3 class="carousel-caption__title">Eje Cafetero</h3>
+                            <p class="carousel-caption__text">Naturaleza y tradición en estado puro</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide" role="group" aria-roledescription="diapositiva"
+                        aria-label="Diapositiva 4 de 5">
+                        <img src="img/siete_mares.jpeg"
+                            alt="Montañas nevadas y cielo estrellado en Colombia con paisaje natural imponente"
+                            loading="lazy">
+                        <div class="carousel-caption">
+                            <span class="carousel-caption__tag">Colombia</span>
+                            <h3 class="carousel-caption__title">Paisajes de Colombia</h3>
+                            <p class="carousel-caption__text">Aventura en cada horizonte</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide" role="group" aria-roledescription="diapositiva"
+                        aria-label="Diapositiva 5 de 5">
+                        <img src="img/ciudad_amurallada.png"
+                            alt="Pareja viajera mirando un mapa en una ciudad colonial con arquitectura colorida"
+                            loading="lazy">
+                        <div class="carousel-caption">
+                            <span class="carousel-caption__tag">Experiencias</span>
+                            <h3 class="carousel-caption__title">Momentos Únicos</h3>
+                            <p class="carousel-caption__text">Cada viaje es una historia por contar</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Controles del carrusel -->
+                <button class="carousel-btn carousel-btn--prev" id="carousel-prev" aria-label="Imagen anterior">
+                    <span aria-hidden="true">‹</span>
+                </button>
+                <button class="carousel-btn carousel-btn--next" id="carousel-next" aria-label="Imagen siguiente">
+                    <span aria-hidden="true">›</span>
+                </button>
+
+                <!-- Indicadores -->
+                <div class="carousel-dots" id="carousel-dots" role="tablist" aria-label="Seleccionar diapositiva">
+                    <button class="dot active" role="tab" aria-selected="true" aria-label="Diapositiva 1"
+                        data-index="0"></button>
+                    <button class="dot" role="tab" aria-selected="false" aria-label="Diapositiva 2"
+                        data-index="1"></button>
+                    <button class="dot" role="tab" aria-selected="false" aria-label="Diapositiva 3"
+                        data-index="2"></button>
+                    <button class="dot" role="tab" aria-selected="false" aria-label="Diapositiva 4"
+                        data-index="3"></button>
+                    <button class="dot" role="tab" aria-selected="false" aria-label="Diapositiva 5"
+                        data-index="4"></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PAQUETES ===== -->
+        <section id="paquetes" class="section paquetes" aria-labelledby="paquetes-heading">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-tag">Paquetes Turísticos</span>
+                    <h2 id="paquetes-heading" class="section-title">Elige tu Experiencia</h2>
+                    <p class="section-subtitle">Paquetes diseñados para crear los mejores recuerdos de tu vida.</p>
+                </header>
+
+                <div class="paquetes-grid">
+
+                    <!-- Paquete 1: Cartagena -->
+                    <article class="paquete-card fade-in-up" id="paquete-cartagena">
+                        <div class="paquete-card__image">
+                            <img src="img/cartagena.png"
+                                alt="Vista de Cartagena de Indias con la muralla histórica y el mar Caribe"
+                                loading="lazy">
+                            <span class="paquete-badge">⭐ Popular</span>
+                        </div>
+                        <div class="paquete-card__body">
+                            <div class="paquete-card__header">
+                                <span class="paquete-card__destination">🏖️ Cartagena, Colombia</span>
+                                <div class="paquete-card__price">
+                                    <span class="price-amount">$1.250.000</span>
+                                    <span class="price-currency">COP / persona</span>
+                                </div>
+                            </div>
+                            <h3 class="paquete-card__title">Cartagena Mágica</h3>
+                            <p class="paquete-card__duration">⏱ 5 días / 4 noches</p>
+                            <p class="paquete-card__desc">Descubre la magia de Cartagena, disfruta de sus playas,
+                                recorre la ciudad amurallada y vive una experiencia inolvidable en el Caribe colombiano.
+                            </p>
+                            <ul class="paquete-card__includes" aria-label="Servicios incluidos">
+                                <li>✓ Alojamiento hotel 3 estrellas</li>
+                                <li>✓ Desayunos diarios</li>
+                                <li>✓ City tour por Cartagena</li>
+                                <li>✓ Visita a Playa Blanca</li>
+                            </ul>
+                            <button class="btn btn--primary btn--full"
+                                aria-label="Ver detalles del paquete Cartagena Mágica"
+                                data-modal="paquete-cartagena-modal">
+                                Ver detalles
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Paquete 2: San Andrés -->
+                    <article class="paquete-card paquete-card--featured fade-in-up" id="paquete-sanandres">
+                        <div class="paquete-card__image">
+                            <img src="img/siete_mares.jpeg"
+                                alt="Aguas turquesas de San Andrés con botes y palmeras tropicales" loading="lazy">
+                            <span class="paquete-badge paquete-badge--gold">🌟 Destacado</span>
+                        </div>
+                        <div class="paquete-card__body">
+                            <div class="paquete-card__header">
+                                <span class="paquete-card__destination">🌊 San Andrés, Colombia</span>
+                                <div class="paquete-card__price">
+                                    <span class="price-amount">$1.450.000</span>
+                                    <span class="price-currency">COP / persona</span>
+                                </div>
+                            </div>
+                            <h3 class="paquete-card__title">Paraíso San Andrés</h3>
+                            <p class="paquete-card__duration">⏱ 4 días / 3 noches</p>
+                            <p class="paquete-card__desc">Disfruta del mar de los siete colores, relájate en sus playas
+                                y descubre la belleza natural única de San Andrés Isla en el Caribe colombiano.</p>
+                            <ul class="paquete-card__includes" aria-label="Servicios incluidos">
+                                <li>✓ Alojamiento hotel boutique</li>
+                                <li>✓ Desayunos incluidos</li>
+                                <li>✓ Tour por la isla</li>
+                                <li>✓ Actividad acuática (snorkel/buceo)</li>
+                            </ul>
+                            <button class="btn btn--accent btn--full"
+                                aria-label="Ver detalles del paquete Paraíso San Andrés"
+                                data-modal="paquete-sanandres-modal">
+                                Ver detalles
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Paquete 3: Eje Cafetero -->
+                    <article class="paquete-card fade-in-up" id="paquete-cafetero">
+                        <div class="paquete-card__image">
+                            <img src="img/cafetero.png"
+                                alt="Finca cafetera rodeada de montañas verdes en el Eje Cafetero de Colombia"
+                                loading="lazy">
+                            <span class="paquete-badge paquete-badge--green">🌿 Eco</span>
+                        </div>
+                        <div class="paquete-card__body">
+                            <div class="paquete-card__header">
+                                <span class="paquete-card__destination">☕ Eje Cafetero, Colombia</span>
+                                <div class="paquete-card__price">
+                                    <span class="price-amount">$1.100.000</span>
+                                    <span class="price-currency">COP / persona</span>
+                                </div>
+                            </div>
+                            <h3 class="paquete-card__title">Aventura Cafetera</h3>
+                            <p class="paquete-card__duration">⏱ 5 días / 4 noches</p>
+                            <p class="paquete-card__desc">Vive una experiencia rodeada de naturaleza, montañas y
+                                tradición mientras descubres la fascinante cultura del café colombiano.</p>
+                            <ul class="paquete-card__includes" aria-label="Servicios incluidos">
+                                <li>✓ Alojamiento hacienda cafetera</li>
+                                <li>✓ Desayunos típicos</li>
+                                <li>✓ Visita a finca cafetera</li>
+                                <li>✓ Recorrido por pueblos patrimoniales</li>
+                            </ul>
+                            <button class="btn btn--primary btn--full"
+                                aria-label="Ver detalles del paquete Aventura Cafetera"
+                                data-modal="paquete-cafetero-modal">
+                                Ver detalles
+                            </button>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== GALERÍA ===== -->
+        <section id="galeria" class="section galeria" aria-labelledby="galeria-heading">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-tag">Galería de Viajes</span>
+                    <h2 id="galeria-heading" class="section-title">Momentos Inolvidables</h2>
+                    <p class="section-subtitle">Cada imagen es una historia vivida. Haz clic para explorar.</p>
+                </header>
+
+                <div class="gallery-grid" role="list">
+
+                    <figure class="gallery-item fade-in-up" role="listitem">
+                        <button class="gallery-btn" aria-label="Ampliar imagen: Ciudad amurallada de Cartagena"
+                            data-src="img/ciudad_amurallada.png"
+                            data-caption="Ciudad Amurallada de Cartagena de Indias">
+                            <img src="img/ciudad_amurallada.png"
+                                alt="Ciudad amurallada de Cartagena de Indias con arquitectura colonial colorida"
+                                loading="lazy">
+                            <div class="gallery-item__overlay" aria-hidden="true">
+                                <span class="gallery-item__icon">🔍</span>
+                                <span class="gallery-item__label">Cartagena</span>
+                            </div>
+                        </button>
+                        <figcaption class="visually-hidden">Ciudad Amurallada de Cartagena de Indias</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item gallery-item--wide fade-in-up" role="listitem">
+                        <button class="gallery-btn" aria-label="Ampliar imagen: Aguas cristalinas de San Andrés"
+                            data-src="img/siete_mares.jpeg"
+                            data-caption="Las aguas de siete colores de San Andrés Isla">
+                            <img src="img/siete_mares.jpeg"
+                                alt="Aguas cristalinas y turquesas de siete colores en San Andrés Isla" loading="lazy">
+                            <div class="gallery-item__overlay" aria-hidden="true">
+                                <span class="gallery-item__icon">🔍</span>
+                                <span class="gallery-item__label">San Andrés</span>
+                            </div>
+                        </button>
+                        <figcaption class="visually-hidden">Las aguas de siete colores de San Andrés Isla</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item gallery-item--tall fade-in-up" role="listitem">
+                        <button class="gallery-btn" aria-label="Ampliar imagen: Eje Cafetero colombiano"
+                            data-src="img/cafetero.png" data-caption="Los verdes paisajes del Eje Cafetero Colombiano">
+                            <img src="img/cafetero.png"
+                                alt="Exuberante paisaje verde de montañas en el Eje Cafetero de Colombia"
+                                loading="lazy">
+                            <div class="gallery-item__overlay" aria-hidden="true">
+                                <span class="gallery-item__icon">🔍</span>
+                                <span class="gallery-item__label">Eje Cafetero</span>
+                            </div>
+                        </button>
+                        <figcaption class="visually-hidden">Los verdes paisajes del Eje Cafetero Colombiano</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item fade-in-up" role="listitem">
+                        <button class="gallery-btn" aria-label="Ampliar imagen: Región Caribe colombiana"
+                            data-src="img/region_caribe.png" data-caption="Playa paradisíaca del Caribe colombiano">
+                            <img src="img/region_caribe.png"
+                                alt="Playa tropical paradisíaca de arena blanca con palmeras y aguas cristalinas"
+                                loading="lazy">
+                            <div class="gallery-item__overlay" aria-hidden="true">
+                                <span class="gallery-item__icon">🔍</span>
+                                <span class="gallery-item__label">Playas</span>
+                            </div>
+                        </button>
+                        <figcaption class="visually-hidden">Playa paradisíaca del Caribe colombiano</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item fade-in-up" role="listitem">
+                        <button class="gallery-btn" aria-label="Ampliar imagen: Cultura colombiana tradicional"
+                            data-src="img/cultura.png" data-caption="La rica cultura y tradición colombiana">
+                            <img src="img/cultura.png"
+                                alt="Viajeros explorando la cultura colombiana con arquitectura colonial de fondo"
+                                loading="lazy">
+                            <div class="gallery-item__overlay" aria-hidden="true">
+                                <span class="gallery-item__icon">🔍</span>
+                                <span class="gallery-item__label">Cultura</span>
+                            </div>
+                        </button>
+                        <figcaption class="visually-hidden">La rica cultura y tradición colombiana</figcaption>
+                    </figure>
+
+                    <figure class="gallery-item fade-in-up" role="listitem">
+                        <button class="gallery-btn" aria-label="Ampliar imagen: Naturaleza y aventura en Colombia"
+                            data-src="img/paisajes_colombianos.png"
+                            data-caption="Naturaleza y aventura en los paisajes colombianos">
+                            <img src="img/paisajes_colombianos.png"
+                                alt="Paisaje natural imponente de montañas colombianas con aventura y naturaleza"
+                                loading="lazy">
+                            <div class="gallery-item__overlay" aria-hidden="true">
+                                <span class="gallery-item__icon">🔍</span>
+                                <span class="gallery-item__label">Naturaleza</span>
+                            </div>
+                        </button>
+                        <figcaption class="visually-hidden">Naturaleza y aventura en los paisajes colombianos
+                        </figcaption>
+                    </figure>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== RESEÑAS ===== -->
+        <section id="resenas" class="section resenas" aria-labelledby="resenas-heading">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-tag">Testimonios</span>
+                    <h2 id="resenas-heading" class="section-title">Lo que Dicen Nuestros Viajeros</h2>
+                    <p class="section-subtitle">Experiencias reales de personas que confiaron en Aventura Global.</p>
+                </header>
+
+                <div class="resenas-grid">
+
+                    <article class="resena-card fade-in-up" aria-label="Reseña de Laura Martínez">
+                        <div class="resena-card__header">
+                            <div class="resena-avatar" aria-hidden="true">LM</div>
+                            <div class="resena-info">
+                                <h3 class="resena-name">Laura Martínez</h3>
+                                <span class="resena-location">📍 Bogotá, Colombia</span>
+                            </div>
+                            <div class="resena-rating" aria-label="5 estrellas de 5">
+                                <span aria-hidden="true">★★★★★</span>
+                            </div>
+                        </div>
+                        <blockquote class="resena-card__body">
+                            <p>"Todo estuvo perfectamente organizado. Cartagena fue una experiencia increíble y
+                                definitivamente volvería a viajar con Aventura Global. El servicio fue de primera
+                                clase."</p>
+                        </blockquote>
+                        <footer class="resena-card__footer">
+                            <span class="resena-destination">✈️ Cartagena Mágica</span>
+                            <time class="resena-date" datetime="2024-03">Marzo 2024</time>
+                        </footer>
+                    </article>
+
+                    <article class="resena-card resena-card--featured fade-in-up"
+                        aria-label="Reseña de Daniel Rodríguez">
+                        <div class="resena-card__header">
+                            <div class="resena-avatar resena-avatar--accent" aria-hidden="true">DR</div>
+                            <div class="resena-info">
+                                <h3 class="resena-name">Daniel Rodríguez</h3>
+                                <span class="resena-location">📍 Medellín, Colombia</span>
+                            </div>
+                            <div class="resena-rating" aria-label="5 estrellas de 5">
+                                <span aria-hidden="true">★★★★★</span>
+                            </div>
+                        </div>
+                        <blockquote class="resena-card__body">
+                            <p>"San Andrés superó completamente mis expectativas. El viaje fue cómodo, divertido y muy
+                                bien organizado. No puedo esperar para regresar con mi familia."</p>
+                        </blockquote>
+                        <footer class="resena-card__footer">
+                            <span class="resena-destination">✈️ Paraíso San Andrés</span>
+                            <time class="resena-date" datetime="2024-05">Mayo 2024</time>
+                        </footer>
+                    </article>
+
+                    <article class="resena-card fade-in-up" aria-label="Reseña de Camila Torres">
+                        <div class="resena-card__header">
+                            <div class="resena-avatar resena-avatar--green" aria-hidden="true">CT</div>
+                            <div class="resena-info">
+                                <h3 class="resena-name">Camila Torres</h3>
+                                <span class="resena-location">📍 Cali, Colombia</span>
+                            </div>
+                            <div class="resena-rating" aria-label="5 estrellas de 5">
+                                <span aria-hidden="true">★★★★★</span>
+                            </div>
+                        </div>
+                        <blockquote class="resena-card__body">
+                            <p>"La experiencia en el Eje Cafetero fue espectacular. Me encantaron los paisajes, las
+                                actividades y la calidez de la gente. ¡Aventura Global lo mejor!"</p>
+                        </blockquote>
+                        <footer class="resena-card__footer">
+                            <span class="resena-destination">✈️ Aventura Cafetera</span>
+                            <time class="resena-date" datetime="2024-07">Julio 2024</time>
+                        </footer>
+                    </article>
+
+                </div>
+
+                <div class="resenas-cta fade-in-up">
+                    <p>¿Ya viajaste con nosotros? <strong>¡Comparte tu experiencia!</strong></p>
+                    <a href="#contacto" class="btn btn--outline">Escribir Reseña</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACTO ===== -->
+        <section id="contacto" class="section contacto" aria-labelledby="contacto-heading">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-tag">Contáctanos</span>
+                    <h2 id="contacto-heading" class="section-title">Planifica tu Aventura</h2>
+                    <p class="section-subtitle">Estamos listos para hacer realidad el viaje de tus sueños.</p>
+                </header>
+
+                <div class="contacto-layout">
+
+                    <div class="contacto-info fade-in-up">
+                        <h3 class="contacto-info__title">¿Listo para explorar?</h3>
+                        <p class="contacto-info__desc">Nuestros asesores de viajes están disponibles para ayudarte a
+                            planificar la experiencia perfecta. ¡No esperes más!</p>
+
+                        <ul class="contacto-details" aria-label="Información de contacto">
+                            <li class="contacto-detail-item">
+                                <span class="detail-icon" aria-hidden="true">📞</span>
+                                <div>
+                                    <span class="detail-label">Teléfono</span>
+                                    <span class="detail-value">+57 (1) 234-5678</span>
+                                </div>
+                            </li>
+                            <li class="contacto-detail-item">
+                                <span class="detail-icon" aria-hidden="true">📧</span>
+                                <div>
+                                    <span class="detail-label">Correo</span>
+                                    <span class="detail-value">info@aventuraglobal.co</span>
+                                </div>
+                            </li>
+                            <li class="contacto-detail-item">
+                                <span class="detail-icon" aria-hidden="true">📍</span>
+                                <div>
+                                    <span class="detail-label">Oficina</span>
+                                    <span class="detail-value">Cra 7 #32-45, Bogotá, Colombia</span>
+                                </div>
+                            </li>
+                            <li class="contacto-detail-item">
+                                <span class="detail-icon" aria-hidden="true">⏰</span>
+                                <div>
+                                    <span class="detail-label">Horario</span>
+                                    <span class="detail-value">Lun–Vie: 8am–6pm · Sáb: 9am–2pm</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="contacto-form-wrapper fade-in-up">
+                        <form id="contact-form" class="contact-form" novalidate aria-label="Formulario de contacto">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="nombre" class="form-label">Nombre completo <span class="form-required"
+                                            aria-hidden="true">*</span></label>
+                                    <input type="text" id="nombre" name="nombre" class="form-input"
+                                        placeholder="Tu nombre completo" required autocomplete="name"
+                                        aria-required="true">
+                                    <span class="form-error" id="nombre-error" role="alert" aria-live="polite"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Correo electrónico <span class="form-required"
+                                            aria-hidden="true">*</span></label>
+                                    <input type="email" id="email" name="email" class="form-input"
+                                        placeholder="tu@correo.com" required autocomplete="email" aria-required="true">
+                                    <span class="form-error" id="email-error" role="alert" aria-live="polite"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="telefono" class="form-label">Teléfono</label>
+                                    <input type="tel" id="telefono" name="telefono" class="form-input"
+                                        placeholder="+57 300 000 0000" autocomplete="tel">
+                                </div>
+                                <div class="form-group">
+                                    <label for="destino" class="form-label">Destino de interés <span
+                                            class="form-required" aria-hidden="true">*</span></label>
+                                    <select id="destino" name="destino" class="form-select" required
+                                        aria-required="true">
+                                        <option value="" disabled selected>Selecciona un destino</option>
+                                        <option value="cartagena">Cartagena Mágica</option>
+                                        <option value="san-andres">Paraíso San Andrés</option>
+                                        <option value="eje-cafetero">Aventura Cafetera</option>
+                                        <option value="otro">Otro destino</option>
+                                    </select>
+                                    <span class="form-error" id="destino-error" role="alert" aria-live="polite"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="mensaje" class="form-label">Mensaje <span class="form-required"
+                                        aria-hidden="true">*</span></label>
+                                <textarea id="mensaje" name="mensaje" class="form-textarea" rows="5"
+                                    placeholder="Cuéntanos sobre tu aventura ideal: fechas, número de personas, preferencias..."
+                                    required aria-required="true"></textarea>
+                                <span class="form-error" id="mensaje-error" role="alert" aria-live="polite"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn--primary btn--full btn--lg" id="form-submit">
+                                <span class="btn-text">Enviar Mensaje</span>
+                                <span class="btn-icon" aria-hidden="true">✈</span>
+                            </button>
+
+                            <div class="form-success" id="form-success" role="alert" aria-live="polite" hidden>
+                                <span class="form-success__icon" aria-hidden="true">✅</span>
+                                <p>¡Gracias por contactar a Aventura Global! Pronto nos comunicaremos contigo.</p>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-top">
+            <div class="container footer-top__grid">
+
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="brand-icon" aria-hidden="true">✈</span>
+                        <span class="brand-name">Aventura <strong>Global</strong></span>
+                    </div>
+                    <p class="footer-slogan">Viaja. Explora. Vive.</p>
+                    <p class="footer-desc">Somos una agencia de viajes colombiana comprometida con crear experiencias
+                        únicas e inolvidables para cada viajero.</p>
+                    <div class="footer-social" aria-label="Redes sociales">
+                        <a href="#" class="social-link" aria-label="Facebook de Aventura Global">
+                            <span aria-hidden="true">f</span>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram de Aventura Global">
+                            <span aria-hidden="true">in</span>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter de Aventura Global">
+                            <span aria-hidden="true">tw</span>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube de Aventura Global">
+                            <span aria-hidden="true">yt</span>
+                        </a>
+                    </div>
+                </div>
+
+                <nav class="footer-nav" aria-label="Navegación del pie de página">
+                    <h3 class="footer-nav__title">Navegación</h3>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#destinos">Destinos</a></li>
+                        <li><a href="#paquetes">Paquetes</a></li>
+                        <li><a href="#galeria">Galería</a></li>
+                        <li><a href="#resenas">Reseñas</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer-destinos">
+                    <h3 class="footer-nav__title">Destinos</h3>
+                    <ul>
+                        <li><a href="#destinos">🏖️ Cartagena Mágica</a></li>
+                        <li><a href="#destinos">🌊 Paraíso San Andrés</a></li>
+                        <li><a href="#destinos">☕ Aventura Cafetera</a></li>
+                        <li><a href="#paquetes">Ver todos los paquetes</a></li>
+                    </ul>
+                </div>
+
+                <address class="footer-contact" aria-label="Datos de contacto">
+                    <h3 class="footer-nav__title">Contacto</h3>
+                    <ul>
+                        <li>📞 +57 (1) 234-5678</li>
+                        <li>📧 info@aventuraglobal.co</li>
+                        <li>📍 Cra 7 #32-45, Bogotá</li>
+                        <li>⏰ Lun–Vie: 8am–6pm</li>
+                    </ul>
+                </address>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom__inner">
+                <p>© <span id="footer-year">2024</span> Aventura Global. Todos los derechos reservados.</p>
+                <p class="footer-credits">Diseñado con ❤️ para explorar Colombia</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== MODALES DE PAQUETES ==================== -->
+
+    <!-- Modal: Cartagena -->
+    <div class="modal" id="paquete-cartagena-modal" role="dialog" aria-modal="true"
+        aria-labelledby="modal-cartagena-title" hidden>
+        <div class="modal-overlay" aria-hidden="true"></div>
+        <div class="modal-dialog">
+            <button class="modal-close" aria-label="Cerrar modal">✕</button>
+            <div class="modal-image">
+                <img src="img/cartagena.png" alt="Vista de Cartagena de Indias con la ciudad amurallada" loading="lazy">
+            </div>
+            <div class="modal-body">
+                <span class="modal-tag">🏖️ Cartagena, Colombia</span>
+                <h3 id="modal-cartagena-title" class="modal-title">Cartagena Mágica</h3>
+                <div class="modal-meta">
+                    <span class="modal-duration">⏱ 5 días / 4 noches</span>
+                    <span class="modal-price">$1.250.000 COP <small>/ persona</small></span>
+                </div>
+                <p class="modal-desc">Descubre la magia de Cartagena, una de las ciudades más hermosas de Colombia.
+                    Disfruta de sus playas caribeñas de aguas cristalinas, recorre la histórica ciudad amurallada
+                    declarada Patrimonio de la Humanidad y vive una experiencia cultural inolvidable en el corazón del
+                    Caribe colombiano.</p>
+                <div class="modal-includes">
+                    <h4>¿Qué incluye?</h4>
+                    <ul>
+                        <li>✓ Alojamiento hotel 3 estrellas (4 noches)</li>
+                        <li>✓ Desayunos diarios incluidos</li>
+                        <li>✓ City tour por la Ciudad Amurallada</li>
+                        <li>✓ Visita a Playa Blanca (transporte incluido)</li>
+                        <li>✓ Traslados aeropuerto-hotel</li>
+                        <li>✓ Guía turístico local</li>
+                    </ul>
+                </div>
+                <a href="#contacto" class="btn btn--primary btn--full modal-cta">¡Reservar ahora!</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: San Andrés -->
+    <div class="modal" id="paquete-sanandres-modal" role="dialog" aria-modal="true"
+        aria-labelledby="modal-sanandres-title" hidden>
+        <div class="modal-overlay" aria-hidden="true"></div>
+        <div class="modal-dialog">
+            <button class="modal-close" aria-label="Cerrar modal">✕</button>
+            <div class="modal-image">
+                <img src="img/siete_mares.jpeg" alt="Aguas turquesas de San Andrés con palmeras y playa tropical"
+                    loading="lazy">
+            </div>
+            <div class="modal-body">
+                <span class="modal-tag">🌊 San Andrés, Colombia</span>
+                <h3 id="modal-sanandres-title" class="modal-title">Paraíso San Andrés</h3>
+                <div class="modal-meta">
+                    <span class="modal-duration">⏱ 4 días / 3 noches</span>
+                    <span class="modal-price modal-price--accent">$1.450.000 COP <small>/ persona</small></span>
+                </div>
+                <p class="modal-desc">Descubre el famoso mar de los siete colores de San Andrés Isla, una joya del
+                    Caribe colombiano. Relájate en sus playas de arena blanca, disfruta de aguas cristalinas perfectas
+                    para el buceo y el snorkel, y explora la rica biodiversidad marina de la Reserva de Biosfera
+                    Seaflower.</p>
+                <div class="modal-includes">
+                    <h4>¿Qué incluye?</h4>
+                    <ul>
+                        <li>✓ Alojamiento hotel boutique frente al mar (3 noches)</li>
+                        <li>✓ Desayunos incluidos todos los días</li>
+                        <li>✓ Tour completo por la isla</li>
+                        <li>✓ Actividad acuática (snorkel o buceo introductorio)</li>
+                        <li>✓ Traslados aeropuerto-hotel</li>
+                        <li>✓ Guía turístico especializado</li>
+                    </ul>
+                </div>
+                <a href="#contacto" class="btn btn--accent btn--full modal-cta">¡Reservar ahora!</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Eje Cafetero -->
+    <div class="modal" id="paquete-cafetero-modal" role="dialog" aria-modal="true"
+        aria-labelledby="modal-cafetero-title" hidden>
+        <div class="modal-overlay" aria-hidden="true"></div>
+        <div class="modal-dialog">
+            <button class="modal-close" aria-label="Cerrar modal">✕</button>
+            <div class="modal-image">
+                <img src="img/cafetero.png"
+                    alt="Hermosa finca cafetera con paisaje de montañas verdes en el Eje Cafetero" loading="lazy">
+            </div>
+            <div class="modal-body">
+                <span class="modal-tag">☕ Eje Cafetero, Colombia</span>
+                <h3 id="modal-cafetero-title" class="modal-title">Aventura Cafetera</h3>
+                <div class="modal-meta">
+                    <span class="modal-duration">⏱ 5 días / 4 noches</span>
+                    <span class="modal-price">$1.100.000 COP <small>/ persona</small></span>
+                </div>
+                <p class="modal-desc">Sumérgete en la cultura cafetera más auténtica de Colombia. Vive rodeado de
+                    montañas verdes, aprende el proceso completo del café, visita haciendas históricas y explora los
+                    hermosos pueblos patrimoniales de la región declarada Patrimonio Cultural de la Humanidad por la
+                    UNESCO.</p>
+                <div class="modal-includes">
+                    <h4>¿Qué incluye?</h4>
+                    <ul>
+                        <li>✓ Alojamiento en hacienda cafetera (4 noches)</li>
+                        <li>✓ Desayunos típicos de la región</li>
+                        <li>✓ Visita completa a finca cafetera (cultivo a taza)</li>
+                        <li>✓ Recorrido por pueblos patrimoniales (Salento, Filandia)</li>
+                        <li>✓ Traslados incluidos durante el recorrido</li>
+                        <li>✓ Guía experto en cultura cafetera</li>
+                    </ul>
+                </div>
+                <a href="#contacto" class="btn btn--primary btn--full modal-cta">¡Reservar ahora!</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== LIGHTBOX ==================== -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" hidden>
+        <div class="lightbox-overlay" aria-hidden="true"></div>
+        <div class="lightbox-content">
+            <button class="lightbox-close" aria-label="Cerrar imagen ampliada">✕</button>
+            <figure class="lightbox-figure">
+                <img src="" alt="" class="lightbox-img" id="lightbox-img">
+                <figcaption class="lightbox-caption" id="lightbox-caption"></figcaption>
+            </figure>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
